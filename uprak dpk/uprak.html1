@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<hmtml lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="uprak.css">
+    </head>
+    <body>
+           
+        <header>
+            <h2>Restoran Nusantara</h2>
+            <nav>
+                <a href="#">beranda</a>
+                <a href="#menu">menu</a>
+                <a href="#about">tentang </a>
+                <a href="#contact">kontak</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Selamat Datang</h1>
+                <p>Nikmati hidangan terbaik dengan cita rasa istemewa</p>
+            </div>
+        </section>
+
+          <section class="menu" id="menu">
+            <h2>Menu Favorit</h2>
+
+            <dIv> class="cards">
+
+                <div class="card">
+                    <img src="download (2).jpg" alt="pizza">
+                    <div class=" card-content">
+                        <h3>Pizza Spesial</h3>
+                        <p> pizza dengan topping premium dan keju melimpah</p>
+                        <span class="price">Rp85.000</span>
+                    </div>
+                    </di>
+
+                    <div class="card">
+                        <img src="download (1).jpg" alt="steak">
+                        <div class=" card-content">
+                            <h3>Beef Steak</h3>
+                            <p> pizza daging sapi pilihan dengan saus special</p>
+                            <span class="price">Rp120.000</span>
+                        </div>
+                        </di>
+                    </div>
+                </section>
+
+                <section class="about" id="about">
+                    <h2>tentang kami</h2>
+                    <p>Restoran Nusantara didirikan pada tahun 2005 dengan visi menyajikan hidangan berkualitas tinggi yang mencerminkan kekayaan kuliner Indonesia. Kami berkomitmen untuk menggunakan bahan-bahan segar dan resep autentik untuk memberikan pengalaman makan yang tak terlupakan bagi setiap pelanggan.</p>
+                </section>
+
+                <footer id="contact">
+                    <p> Jln.kuliner no.123</p>
+                    <p>Email:2026restoranusantara</p>
+                    <p>Telepon: 08123456789</p>
+                </footer>
+    </body>
+</html>
